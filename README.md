@@ -86,7 +86,7 @@ Each project gets:
 
 ```bash
 # Local machine
-ln -s /Users/user/obsidian-ramos ~/project/wiki
+ln -s "/Users/user/Obsidian Vault/obsidian-ramos" ~/project/wiki
 
 # VPS
 ln -s /root/obsidian-ramos ~/project/wiki

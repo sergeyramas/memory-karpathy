@@ -29,7 +29,7 @@ queries         = runtime           (использование знаний)
 │       ▼               ▼               ▼         ▼               │
 │  ┌─────────────────────────────────────────────────┐           │
 │  │              Obsidian Vault                      │           │
-│  │  /Users/user/obsidian-ramos                      │           │
+│  │  /Users/user/Obsidian Vault/obsidian-ramos                      │           │
 │  │                                                  │           │
 │  │  index.md ── Master Index (retrieval mechanism)  │           │
 │  │  log.md ──── Build Log (append-only)             │           │
@@ -178,7 +178,7 @@ LOCAL MACHINE (Mac)                    VPS (Linux)
 │   wiki/ ─→ vault     │     │   wiki/ ─→ vault     │
 │   AGENTS.md          │     │   AGENTS.md          │
 │                      │     │                      │
-│ ~/obsidian-ramos/    │     │ /root/obsidian-ramos/│
+│ ~/Obsidian Vault/obsidian-ramos/    │     │ /root/obsidian-ramos/│
 │   (Obsidian vault)   │     │   (git clone)        │
 │                      │     │                      │
 │ ~/.claude-memory-    │     │ ~/.claude-memory-    │
