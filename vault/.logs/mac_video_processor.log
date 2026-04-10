@@ -1,0 +1,164 @@
+[mac-video-processor] 2026-03-26T16:41:50Z capture=/Users/user/obsidian-ramos/Obsidian_Ramdas/Inbox/2026-03-26_video_capture_mac_worker_test_jNQXAC9IVRw.md
+[mac-video-processor] url=https://www.youtube.com/watch?v=jNQXAC9IVRw
+{"note_path": "Obsidian_Ramdas/Transcriptions/Video/2026-03-26_Разбор_Me_at_the_zoo_jNQXAC9IVRw.md", "raw_path": "", "transcript_status": "partial_missing", "inserted_services": []}
+[mac-video-processor] 2026-03-26T18:50:47Z capture=/Users/user/obsidian-ramos/Obsidian_Ramdas/Inbox/2026-03-26_video_capture_video_capture_75xdfhvepwy_75XdfHvepWY.md
+[mac-video-processor] url=https://youtu.be/75XdfHvepWY?si=VRl6Qlu-gRxOiKNl
+{"note_path": "Obsidian_Ramdas/Transcriptions/Video/2026-03-26_Разбор_Альтман_попрощался_с_разработчиками_27_млрд_Воложу_ИИ_учит_себя_сам_Новинки_от_Clau_75XdfHvepWY.md", "raw_path": "", "transcript_status": "partial_missing", "inserted_services": []}
+[mac-video-processor] 2026-03-26T19:06:32Z capture=/Users/user/obsidian-ramos/Obsidian_Ramdas/Inbox/2026-03-26_video_capture_video_capture_4aefqnsrznk_4aefQNsrZNk.md
+[mac-video-processor] url=https://youtu.be/4aefQNsrZNk?si=InCDKz_h24qx0R7P
+{"note_path": "Obsidian_Ramdas/Transcriptions/Video/2026-03-26_Разбор_AI-команда_агентов_на_ClaudeClaw_создал_запустил_показываю_результат_4aefQNsrZNk.md", "raw_path": "", "transcript_status": "partial_missing", "inserted_services": []}
+[mac-video-processor] 2026-03-27T09:30:10Z capture=/Users/user/obsidian-ramos/Obsidian_Ramdas/Inbox/2026-03-27_video_capture_video_capture_jlpotwslifs_jLPoTWsLifs.md
+[mac-video-processor] url=https://youtu.be/jLPoTWsLifs?si=qKLWph2AXpzAWxW9
+{"ok": false, "error": "[Errno 2] No such file or directory: '/Users/user/obsidian-ramos/Obsidian_Ramdas/Inbox/2026-03-27_video_capture_video_capture_jlpotwslifs_jLPoTWsLifs.md'"}
+Traceback (most recent call last):
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 1067, in <module>
+    main()
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 1061, in main
+    result = process(capture_note_path, video_url)
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 1047, in process
+    update_capture_note(capture_note_path, meta, note_path, raw_written_path, inserted_services)
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 1012, in update_capture_note
+    text = read_text(capture_path)
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 60, in read_text
+    return path.read_text(encoding="utf-8")
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py", line 1256, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py", line 1242, in open
+    return io.open(self, mode, buffering, encoding, errors, newline,
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py", line 1110, in _opener
+    return self._accessor.open(self, flags, mode)
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/user/obsidian-ramos/Obsidian_Ramdas/Inbox/2026-03-27_video_capture_video_capture_jlpotwslifs_jLPoTWsLifs.md'
+[mac-video-processor] 2026-03-28T10:37:20Z capture=/Users/user/obsidian-ramos/_NoteCompanion/Errors/2026-03-27_video_capture_video_capture_3xsheuu8tm8_3XSHEuU8tm8.md
+[mac-video-processor] url=https://youtu.be/3XSHEuU8tm8?si=WqrcxLKf8jLuIczo
+{"bundle_path": "Obsidian_Ramdas/Knowledge/Video/2026-03-28_NEW_NotebookLM_Update_is_INSANE_3XSHEuU8tm8", "overview_path": "Obsidian_Ramdas/Knowledge/Video/2026-03-28_NEW_NotebookLM_Update_is_INSANE_3XSHEuU8tm8/00_Overview.md", "summary_path": "Obsidian_Ramdas/Knowledge/Video/2026-03-28_NEW_NotebookLM_Update_is_INSANE_3XSHEuU8tm8/01_Summary.md", "action_guide_path": "Obsidian_Ramdas/Knowledge/Video/2026-03-28_NEW_NotebookLM_Update_is_INSANE_3XSHEuU8tm8/02_Action_Guide.md", "usefuls_path": "Obsidian_Ramdas/Knowledge/Video/2026-03-28_NEW_NotebookLM_Update_is_INSANE_3XSHEuU8tm8/03_Usefuls.md", "raw_path": "", "transcript_status": "partial_missing", "inserted_services": ["Skool", "Skool", "Go"]}
+[mac-video-processor] 2026-03-28T10:46:51Z capture=/Users/user/obsidian-ramos/_NoteCompanion/Errors/2026-03-27_video_capture_video_capture_bljmmw9ceaa_Bljmmw9CEaA.md
+[mac-video-processor] url=https://youtu.be/Bljmmw9CEaA?si=_1x5cBBSuD2hkc2p
+{"bundle_path": "Obsidian_Ramdas/Knowledge/Video/2026-03-28_Claude_Code_Nano_Banana_Kling_ТОПОВЫЙ_САЙТ_Bljmmw9CEaA", "overview_path": "Obsidian_Ramdas/Knowledge/Video/2026-03-28_Claude_Code_Nano_Banana_Kling_ТОПОВЫЙ_САЙТ_Bljmmw9CEaA/00_Overview.md", "summary_path": "Obsidian_Ramdas/Knowledge/Video/2026-03-28_Claude_Code_Nano_Banana_Kling_ТОПОВЫЙ_САЙТ_Bljmmw9CEaA/01_Summary.md", "action_guide_path": "Obsidian_Ramdas/Knowledge/Video/2026-03-28_Claude_Code_Nano_Banana_Kling_ТОПОВЫЙ_САЙТ_Bljmmw9CEaA/02_Action_Guide.md", "usefuls_path": "Obsidian_Ramdas/Knowledge/Video/2026-03-28_Claude_Code_Nano_Banana_Kling_ТОПОВЫЙ_САЙТ_Bljmmw9CEaA/03_Usefuls.md", "raw_path": "", "transcript_status": "partial_missing", "inserted_services": []}
+[mac-video-processor] 2026-03-28T10:57:18Z capture=/Users/user/obsidian-ramos/_NoteCompanion/Errors/2026-03-27_video_capture_video_capture_myrtzvikbi0_MYRTzvIkbi0.md
+[mac-video-processor] url=https://youtu.be/MYRTzvIkbi0?si=ovJe0MWeHO1s5WIv
+{"bundle_path": "Obsidian_Ramdas/Knowledge/Video/2026-03-28_Свой_VPN_за_2_продажа_его_в_Telegram_на_полном_автомате_Отдаю_код_бота_бесплатно_MYRTzvIkbi0", "overview_path": "Obsidian_Ramdas/Knowledge/Video/2026-03-28_Свой_VPN_за_2_продажа_его_в_Telegram_на_полном_автомате_Отдаю_код_бота_бесплатно_MYRTzvIkbi0/00_Overview.md", "summary_path": "Obsidian_Ramdas/Knowledge/Video/2026-03-28_Свой_VPN_за_2_продажа_его_в_Telegram_на_полном_автомате_Отдаю_код_бота_бесплатно_MYRTzvIkbi0/01_Summary.md", "action_guide_path": "Obsidian_Ramdas/Knowledge/Video/2026-03-28_Свой_VPN_за_2_продажа_его_в_Telegram_на_полном_автомате_Отдаю_код_бота_бесплатно_MYRTzvIkbi0/02_Action_Guide.md", "usefuls_path": "Obsidian_Ramdas/Knowledge/Video/2026-03-28_Свой_VPN_за_2_продажа_его_в_Telegram_на_полном_автомате_Отдаю_код_бота_бесплатно_MYRTzvIkbi0/03_Usefuls.md", "raw_path": "", "transcript_status": "partial_missing", "inserted_services": ["Github", "Vdsina"]}
+[mac-video-processor] 2026-03-28T11:47:05Z capture=/Users/user/obsidian-ramos/_NoteCompanion/Errors/2026-03-28_video_capture_video_capture_6lxxy5169ci_6LxXY5169cI.md
+[mac-video-processor] url=https://youtu.be/6LxXY5169cI?si=JL_JQlPe69UuiTHk
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 1058
+    """
+       ^
+SyntaxError: f-string expression part cannot include a backslash
+[mac-video-processor] 2026-03-29T06:31:23Z capture=/Users/user/obsidian-ramos/_NoteCompanion/Errors/2026-03-28_video_capture_video_capture_mgutkp_qvlu_MGUtKP-qvLU.md
+[mac-video-processor] url=https://youtu.be/MGUtKP-qvLU?si=SlU9tijmwtr5jEoH
+{"ok": false, "error": "name 'how_to_read_text' is not defined"}
+Traceback (most recent call last):
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 1449, in <module>
+    main()
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 1443, in main
+    result = process(capture_note_path, video_url)
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 1413, in process
+    breakdown_body = build_summary_note(meta, analysis, breakdown_path, action_guide_path, usefuls_path, raw_path if meta.get("transcript") else None)
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 1105, in build_summary_note
+    {callout_block('info', 'Как Читать Эту Note', how_to_read_text)}
+NameError: name 'how_to_read_text' is not defined
+[mac-video-processor] 2026-03-31T12:01:18Z capture=/Users/user/obsidian-ramos/_NoteCompanion/Errors/2026-03-29_video_capture_video_capture_ghx8k7wwkti_GHx8K7WWktI.md
+[mac-video-processor] url=https://youtu.be/GHx8K7WWktI?si=jzBWdc8idXn15RFP
+{"ok": false, "error": "name 'how_to_read_text' is not defined"}
+Traceback (most recent call last):
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 1449, in <module>
+    main()
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 1443, in main
+    result = process(capture_note_path, video_url)
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 1413, in process
+    breakdown_body = build_summary_note(meta, analysis, breakdown_path, action_guide_path, usefuls_path, raw_path if meta.get("transcript") else None)
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 1105, in build_summary_note
+    {callout_block('info', 'Как Читать Эту Note', how_to_read_text)}
+NameError: name 'how_to_read_text' is not defined
+[mac-video-processor] 2026-03-31T16:16:42Z capture=/Users/user/obsidian-ramos/_NoteCompanion/Errors/2026-03-29_video_capture_video_capture_jjptjcqwhqg_JjPtJcqwhqg.md
+[mac-video-processor] url=https://youtu.be/JjPtJcqwhqg?si=-9j89oo7uDA1ELKt
+{"ok": false, "error": "name 'how_to_read_text' is not defined"}
+Traceback (most recent call last):
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 1449, in <module>
+    main()
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 1443, in main
+    result = process(capture_note_path, video_url)
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 1413, in process
+    breakdown_body = build_summary_note(meta, analysis, breakdown_path, action_guide_path, usefuls_path, raw_path if meta.get("transcript") else None)
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 1105, in build_summary_note
+    {callout_block('info', 'Как Читать Эту Note', how_to_read_text)}
+NameError: name 'how_to_read_text' is not defined
+[mac-video-processor] 2026-03-31T18:45:23Z capture=/Users/user/obsidian-ramos/_NoteCompanion/Errors/2026-03-30_video_capture_video_capture_ejytsvwj5v8_eJYTSvWj5v8.md
+[mac-video-processor] url=https://youtu.be/eJYTSvWj5v8?si=tMtlUmhpfPMlqVJ7
+[mac-video-processor] 2026-04-05T07:10:57Z capture=/Users/user/obsidian-ramos/_NoteCompanion/Errors/2026-03-31_video_capture_video_capture_jjptjcqwhqg_JjPtJcqwhqg.md
+[mac-video-processor] url=https://youtu.be/JjPtJcqwhqg?si=Z912DZhzK4Df3NXp
+{"ok": false, "error": "name 'how_to_read_text' is not defined"}
+Traceback (most recent call last):
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 1449, in <module>
+    main()
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 1443, in main
+    result = process(capture_note_path, video_url)
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 1413, in process
+    breakdown_body = build_summary_note(meta, analysis, breakdown_path, action_guide_path, usefuls_path, raw_path if meta.get("transcript") else None)
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 1105, in build_summary_note
+    {callout_block('info', 'Как Читать Эту Note', how_to_read_text)}
+NameError: name 'how_to_read_text' is not defined
+[mac-video-processor] 2026-04-05T07:28:39Z capture=/Users/user/obsidian-ramos/_NoteCompanion/Errors/2026-04-03_video_capture_video_capture_qo8c85eo1dg_Qo8c85eo1Dg.md
+[mac-video-processor] url=https://youtu.be/Qo8c85eo1Dg?si=sVHNeR9KZ3gtobVJ
+{"ok": false, "error": "name 'how_to_read_text' is not defined"}
+Traceback (most recent call last):
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 1449, in <module>
+    main()
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 1443, in main
+    result = process(capture_note_path, video_url)
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 1413, in process
+    breakdown_body = build_summary_note(meta, analysis, breakdown_path, action_guide_path, usefuls_path, raw_path if meta.get("transcript") else None)
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 1105, in build_summary_note
+    {callout_block('info', 'Как Читать Эту Note', how_to_read_text)}
+NameError: name 'how_to_read_text' is not defined
+[mac-video-processor] 2026-04-05T08:01:42Z capture=/Users/user/obsidian-ramos/_NoteCompanion/Errors/2026-04-05_video_capture_video_capture_mqe8pdoyl2w_mQe8pdoyL2w.md
+[mac-video-processor] url=https://youtu.be/mQe8pdoyL2w?si=ESiquKvjtzWWFoHT
+{"ok": false, "error": "name 'how_to_read_text' is not defined"}
+Traceback (most recent call last):
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 1449, in <module>
+    main()
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 1443, in main
+    result = process(capture_note_path, video_url)
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 1413, in process
+    breakdown_body = build_summary_note(meta, analysis, breakdown_path, action_guide_path, usefuls_path, raw_path if meta.get("transcript") else None)
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 1105, in build_summary_note
+    {callout_block('info', 'Как Читать Эту Note', how_to_read_text)}
+NameError: name 'how_to_read_text' is not defined
+[mac-video-processor] 2026-04-06T16:33:07Z capture=/Users/user/obsidian-ramos/_NoteCompanion/Errors/2026-04-06_video_capture_video_capture_xbdntav9g5y_XBDNtAV9G5Y.md
+[mac-video-processor] url=https://youtu.be/XBDNtAV9G5Y?si=WfUfa3tF4eH3pURI
+{"ok": false, "error": "name 'how_to_read_text' is not defined"}
+Traceback (most recent call last):
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 1449, in <module>
+    main()
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 1443, in main
+    result = process(capture_note_path, video_url)
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 1413, in process
+    breakdown_body = build_summary_note(meta, analysis, breakdown_path, action_guide_path, usefuls_path, raw_path if meta.get("transcript") else None)
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 1105, in build_summary_note
+    {callout_block('info', 'Как Читать Эту Note', how_to_read_text)}
+NameError: name 'how_to_read_text' is not defined
+[mac-video-processor] 2026-04-06T19:00:42Z capture=/Users/user/obsidian-ramos/_NoteCompanion/Errors/2026-04-06_video_capture_video_capture_cgonhvfpt0o_cgoNhVfpt0o.md
+[mac-video-processor] url=https://youtu.be/cgoNhVfpt0o?si=-Zi6IPkA8Cw64Zt9
+{"ok": false, "error": "name 'how_to_read_text' is not defined"}
+Traceback (most recent call last):
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 1449, in <module>
+    main()
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 1443, in main
+    result = process(capture_note_path, video_url)
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 1413, in process
+    breakdown_body = build_summary_note(meta, analysis, breakdown_path, action_guide_path, usefuls_path, raw_path if meta.get("transcript") else None)
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 1105, in build_summary_note
+    {callout_block('info', 'Как Читать Эту Note', how_to_read_text)}
+NameError: name 'how_to_read_text' is not defined
+[mac-video-processor] 2026-04-09T17:40:33Z capture=/Users/user/obsidian-ramos/_NoteCompanion/Errors/2026-04-07_video_capture_video_capture_uboqyhorx2a_uboqyhorx2A.md
+[mac-video-processor] url=https://youtu.be/uboqyhorx2A?si=lJkbaEGsmjir9UjS
+{"ok": false, "error": "name 'how_to_read_text' is not defined"}
+Traceback (most recent call last):
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 1449, in <module>
+    main()
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 1443, in main
+    result = process(capture_note_path, video_url)
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 1413, in process
+    breakdown_body = build_summary_note(meta, analysis, breakdown_path, action_guide_path, usefuls_path, raw_path if meta.get("transcript") else None)
+  File "/Users/user/obsidian-ramos/ops/video_pipeline/local_video_processor.py", line 1105, in build_summary_note
+    {callout_block('info', 'Как Читать Эту Note', how_to_read_text)}
+NameError: name 'how_to_read_text' is not defined

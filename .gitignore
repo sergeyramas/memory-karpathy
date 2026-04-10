@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# State files (regenerated automatically)
+compiler/scripts/state.json
+compiler/scripts/last-flush.json
+compiler/scripts/flush.log
+compiler/scripts/compile.log
+compiler/scripts/session-flush-*.md
+compiler/scripts/flush-context-*.md
+compiler/reports/
+
+# Compiler daily logs and knowledge (generated per-machine)
+compiler/daily/
+compiler/knowledge/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Obsidian
+vault/.obsidian/
+
+# Local symlinks
+wiki

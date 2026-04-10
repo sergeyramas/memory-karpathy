@@ -1,0 +1,102 @@
+{
+  "version": "1.0",
+  "initialized": "2026-04-09",
+  "vault_path": "/Users/user/obsidian-ramos",
+  "ingested_sources": [
+    {
+      "path": "~/.claude/projects/-Users-user-Antigraviti/memory/user_profile.md",
+      "source_type": "claude_memory",
+      "project": "antigraviti",
+      "ingested_at": "2026-04-09T00:00:00",
+      "pages_created": ["entities/Sergey-Romashchenko"],
+      "pages_updated": []
+    },
+    {
+      "path": "~/.claude/projects/-Users-user-Antigraviti/memory/project_ebay_system.md",
+      "source_type": "claude_memory",
+      "project": "ebay-automation",
+      "ingested_at": "2026-04-09T00:00:00",
+      "pages_created": ["projects/ebay-automation/ebay-automation"],
+      "pages_updated": []
+    },
+    {
+      "path": "~/.claude/projects/-Users-user-Antigraviti/memory/feedback_obsidian_diary.md",
+      "source_type": "claude_memory",
+      "project": "antigraviti",
+      "ingested_at": "2026-04-09T00:00:00",
+      "pages_created": [],
+      "pages_updated": ["projects/ebay-automation/ebay-automation"]
+    },
+    {
+      "path": "~/.claude/projects/-Users-user-Antigraviti/memory/reference_ebay_docs.md",
+      "source_type": "claude_memory",
+      "project": "ebay-automation",
+      "ingested_at": "2026-04-09T00:00:00",
+      "pages_created": [],
+      "pages_updated": ["projects/ebay-automation/ebay-automation"]
+    },
+    {
+      "path": "~/.claude/projects/-Users-user-ClaudeClaw/memory/MEMORY.md",
+      "source_type": "claude_memory",
+      "project": "claudeclaw",
+      "ingested_at": "2026-04-09T00:00:00",
+      "pages_created": ["entities/ClaudeClaw"],
+      "pages_updated": []
+    },
+    {
+      "path": "~/.claude/projects/-Users-user-Antigraviti-Ebay/52fb9534-f5c9-4de0-aed0-5c0c34736e03.jsonl",
+      "source_type": "claude_conversation",
+      "project": "ebay-automation",
+      "ingested_at": "2026-04-09T00:00:00",
+      "pages_created": ["skills/eBay-email-parsing"],
+      "pages_updated": ["projects/ebay-automation/ebay-automation"]
+    },
+    {
+      "path": "~/.claude/projects/-Users-user-Antigraviti-Betaline-NEW-V1/10d8467e-0134-4713-8360-3559a1616252.jsonl",
+      "source_type": "claude_conversation",
+      "project": "betaline",
+      "ingested_at": "2026-04-09T00:00:00",
+      "pages_created": ["projects/betaline/betaline", "skills/Claude-file-history-recovery"],
+      "pages_updated": []
+    },
+    {
+      "path": "ebay-automation-audit-2026-04-10",
+      "source_type": "live_audit",
+      "project": "ebay-automation",
+      "ingested_at": "2026-04-10T03:55:00Z",
+      "pages_created": [
+        "concepts/SKU-ZIP-collision",
+        "concepts/purchase-pipeline-silent-failures",
+        "concepts/purchase-bot-race-condition",
+        "concepts/cron-double-logging"
+      ],
+      "pages_updated": [
+        "projects/ebay-automation/ebay-automation",
+        "index"
+      ]
+    },
+    {
+      "path": "/Users/user/Antigraviti/Betaline NEW V1/CLAUDE.md",
+      "source_type": "project_rules",
+      "project": "betaline",
+      "ingested_at": "2026-04-10T07:30:00Z",
+      "pages_created": [
+        "projects/betaline/concepts/single-file-index-architecture",
+        "projects/betaline/concepts/vercel-deployment-rules",
+        "projects/betaline/references/block-structure"
+      ],
+      "pages_updated": [
+        "projects/betaline/betaline"
+      ]
+    }
+  ],
+  "last_ingest": "2026-04-10T07:30:00Z",
+  "stats": {
+    "total_pages": 15,
+    "entities": 2,
+    "concepts": 7,
+    "skills": 2,
+    "projects": 2,
+    "references": 1
+  }
+}
